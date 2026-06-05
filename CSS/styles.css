@@ -1,23 +1,32 @@
-h1 {
-  text-align: center;
-
+:root {
+  color: white;
+  font-family: SpaceMono ,monospace;
 }
-.personal-card {
-  padding: 10px;
+
+.card {
+  padding: 2rem;
   background-color: blue;
-  margin:auto;
+  margin: auto;
   width: 600px;
   height: 400px;
-  color: white;
+  margin: 2rem;
+  border-radius: 2% / 5% ;
+  border: solid #070274 6px
+  ;
 }
-.Profile-image {
-
+.card__img {
   height: 100px;
   width: 100px;
-  padding: 5px;
   margin: auto;
+  border: solid white 3px;
+  border-radius: 50%
+
+
 }
-.personal-card a {
-  decoration: none;
-  color: white;
-}
+
+title {
+  text-align: center;
+
+  a {
+    decoration: none;
+  }
