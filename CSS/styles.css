@@ -1,0 +1,23 @@
+h1 {
+  text-align: center;
+
+}
+.personal-card {
+  padding: 10px;
+  background-color: blue;
+  margin:auto;
+  width: 600px;
+  height: 400px;
+  color: white;
+}
+.Profile-image {
+
+  height: 100px;
+  width: 100px;
+  padding: 5px;
+  margin: auto;
+}
+.personal-card a {
+  decoration: none;
+  color: white;
+}
