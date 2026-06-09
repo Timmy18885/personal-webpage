@@ -1,0 +1,33 @@
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  border: solid black 2px;
+  width: 200px;
+  height: 300px;
+  display: flex;
+  justify-content: space-between;
+  background:linear-gradient(to top, lightgrey 1%, white);
+  border-radius: 4%/7%;
+}
+
+.card__left, .card__middle, .card__right {
+  padding: 0.5rem;
+}
+
+.card__left {
+  align-self : flex-start;
+}
+.card__middle {
+  align-self : center;
+  flex-direction : column;
+  display: flex;
+  transform: scale(600%);
+}
+.card__right {
+  align-self : flex-end;
+}

@@ -1,0 +1,39 @@
+:root {
+    font-family: 'Courier New', Courier, monospace;
+    box-sizing: border-box;
+}
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.maintitle {
+    font-weight:900;
+    font-size: 2rem;
+}
+#main-img {
+    height: 4rem;/*para que sea pequeña la imagen*/
+    width: 4rem;
+}
+
+nav {
+    display: flex; /*para hacer que los elementos esten  alineados horizontalmente 
+    (funciona pero por alguna razon las cosas estan una encima de otra)
+    */
+    flex-direction: row;/*(obiamente no funciona)asegurarse que esta horizonta?*/
+    gap: 2rem;
+    ul {
+    display: flex;/*dentro del flex pongo otro flex para poner la lista con los enlaces en fila*/
+    gap: 3rem;/*(no funciona)poner espacios en medios de los elementos de la fila*/
+}
+
+}
+header {
+    background-color: rgb(190, 190, 190);
+}
+
+main, aside {
+    margin: auto;
+    width: 50vw;
+    display: inline-block;
+}

@@ -1,0 +1,51 @@
+:root {
+  box-sizing: border-box;
+  font-family: "Times New Roman","Space Mono", monospace;
+  background-color: black;
+}
+
+.letterBox {
+  padding : 50px;
+  margin-top: 50px;
+  width: 400px;
+  height: 500px;
+  margin: auto;
+  border: solid brown 3px;
+  background: linear-gradient(#F7E1D2, #D9C1AD);
+
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+.letterBox {
+  overflow: hidden;
+}
+
+.letterBox__item {
+  color: red;
+  display: inline-block;
+  padding: 1.5rem;
+  border: solid red 1rem;
+  font-weight: bolder;
+  background: rgb(166 5 5 / 20%);
+
+  }
+
+  .letterBox__item:first-of-type{
+  transform: translate(15rem, -5rem) rotate(-18.024deg);
+
+}
+.letterBox__item:last-of-type {
+    transform: translate(-16rem, 11rem) rotate(0.06turn) scale(140%);
+}
+
+.blurred {
+  filter: blur(3px);
+}
+.Letterend {
+  display: block;
+  
+
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>User experience survey</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <p>Surv surveys - best surveys</p>
+      </nav>
+    </header>
+    <main>
+      <h1>User Experience Survey</h1>
+        <p>In this survey you should describe to us ir you are having a good experience with our products</p>
+      <form class="Container" action="index.html" method="POST">
+        <fieldset class="Container__section">
+          <legend>General rating</legend>
+          <label for="Container__Label"> <!-- idk if i have to put an label here actually-->
+            <p class="Container__Label">How you would you qualify this site:</p>
+          </label>
+          <label for="B">bad</label>
+          <input  type="radio" name="rating" id="B" value="bad">
+          <label for="R"> Regular</label>
+          <input  type="radio" name="rating" value="Regular" id="R">
+          <label for="G">good</label>
+          <input  type="radio" name="rating" value="good" id="G">
+          <label for="E">excellent</label>
+          <input  type="radio" name="rating" value="excellent" id="E">
+        </fieldset>
+        <fieldset class="Container__section">
+          <legend>Details</legend>
+          <label for="Container__Label">
+            <p class="Container__Label">Which secctions did you visited?</p>
+          </label>
+            <input  id="portfolio" name="secction" type="checkbox" value="portfolio">
+            <label for="portfolio">Portfolio <br /></label>
+            <input id="gallery" name="secction" type="checkbox" value="gallery">
+            <label for="gallery">Gallery <br /></label>
+            <input id="mainP" name="secction" type="checkbox" value="main page">
+            <label for="mainP"> Main Page <br /></label>
+
+          <label for="Container__Label">
+            <p class="Container__Label">from where did you knew ME?</p>
+          </label>
+          <select class="#" name="OptionSelect">
+            <option value="SelectPLZ">Please select one option</option>
+            <option value="Google">Google</option>
+            <option value="SM">SocialMedia and Art</option>
+            <option value="idk">idk</option>
+          </select>
+        </fieldset>
+        <fieldset class="Container__section">
+          <legend>Feedback</legend>
+          <label for="Container__Label--especial">
+            <p class="Container__Label--especial">Put all your Feedback here</p>
+          </label>
+          <textarea name="name" rows="8" cols="80"></textarea>
+        </fieldset>
+        <input type="submit" name="sumbit" value="Sumbit and return to homepage">
+
+      </form>
+    </main>
+  </body>
+</html>

@@ -1,18 +1,19 @@
 :root {
-  color: white;
   font-family: SpaceMono ,monospace;
+  ::before;
+  ::after;
+  color: white;
 }
 
 .card {
   padding: 2rem;
   background-color: blue;
-  margin: auto;
+  margin: 3rem auto;
   width: 600px;
   height: 400px;
-  margin: 2rem;
   border-radius: 2% / 5% ;
-  border: solid #070274 6px
-  ;
+  border: solid #070274 6px;
+  overflow: hidden;
 }
 .card__img {
   height: 100px;
@@ -21,13 +22,68 @@
   border: solid white 3px;
   border-radius: 50%
 
-
 }
 
-title {
-  text-align: center;
-
-
-a {
-    decoration: none;
+.card {
+  h2 {
+    font-weight: bolder;
   }
+  a {
+    text-decoration: none;
+    color: white;
+    font-weight:bolder;
+  }
+  li {
+    list-style-type: none;
+  }
+}
+
+.title {
+  text-align: center;
+  font-weight: bolder;
+}
+header, footer  {
+  color: black;
+}
+
+.social-m__list {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  padding-inline-start: 0;
+}
+a:hover {
+  color: gold;
+  transform: scale(110%);
+}
+
+  .card__shine {
+    width: 1200px;
+    background: rgb(255, 255, 255, 20%);
+    pointer-events: none;
+
+  }
+  .card__shine:first-of-type {
+    transform: translate(-34rem, -13rem) rotate(120deg);
+    height: 12rem;
+  }
+  .card__shine:last-of-type {
+    transform: translate(-11rem, -15rem) rotate(120deg);
+    height: 6rem;
+  }
+
+  h2, h3 { /*para borrar los margin hechos por el programa*/
+    margin-block-end: 0;
+    margin-block-start: 0;
+  }
+
+#nabla-Username {
+  font-size: 4rem;
+  font-family: "Nabla", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "EDPT" 100,
+    "EHLT" 12;
+}
