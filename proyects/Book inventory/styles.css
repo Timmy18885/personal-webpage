@@ -1,0 +1,64 @@
+* {
+  text-align: center;
+}
+
+span {
+  display: inline-block;
+}
+
+tr[class="read"] {
+background-image:linear-gradient(to top,darkgreen, lightgreen);
+padding: 0.3rem 1rem;
+border: solid 3px green;
+border-radius: 3%/5%; 
+
+}
+tr[class="to-read"] {
+background-image: linear-gradient(to top,rgb(131, 8, 8), rgb(255, 40, 40));
+padding: 0.3rem 1rem;
+border: solid 3px red;
+border-radius: 3%/5%; 
+}
+tr[class="in-progress"] {
+  background-image: linear-gradient(to top,darkorange, yellow);
+  padding: 0.3rem 1rem;
+  border: solid 3px orange;
+  border-radius: 3%/5%; 
+}
+tr[class="to-read"] span[class="status"] {
+  border: solid black 5px;
+  background-image: linear-gradient(to top, red 90%, white);
+}
+tr[class=read] span[class="status"] {
+  border: solid black 5px;
+    background-image: linear-gradient(to top, lightgreen 90%, white);
+}
+tr[class=in-progress] span[class="status"] {
+  border: solid black 5px;
+    background-image: linear-gradient(to top, yellow 90%, white);
+}
+span[class="status"], span[class^="rate"] {
+  height: 3px;
+  width: 3px;
+  padding: 2px;
+}
+span[class^="rate"] > span {
+  border: solid white 0.2rem;
+  border-radius: 100%;
+  margin: 2px;
+  height: 0.5rem;
+  width: 1rem;
+  background-color: lightgray
+}
+span[class~=one] :first-child {
+  background-image: linear-gradient(to top, black, gold);
+}
+span[class~="one"] :first-child {
+  background-image: linear-gradient(to top, black, gold);
+}
+span[class~="two"] :nth-child(-n+2) {
+  background-image: linear-gradient(to top, black, gold);
+}
+span[class~="three"] span{
+  background-image: linear-gradient(to top, black, gold);
+}
