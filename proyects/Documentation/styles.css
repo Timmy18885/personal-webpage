@@ -1,0 +1,18 @@
+ 
+ @media and screen (min-width: 768px;){
+ #main-doc {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: no-wrap;
+     gap: 5rem;
+  }
+  .left {
+    order: 1;
+    list-style-type: none;
+  }
+  #navbar {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: no-wrap;
+  }
+}
