@@ -1,25 +1,82 @@
-:root {
-  font-family: SpaceMono ,monospace;
-  ::before;
-  ::after;
+  :root {
+  --cardText: white;
+  --cardBG: blue;
+  --bordercard: #070274;
+  --golden: gold;
+  --blackText: rgb(22, 22, 22);
+}
+*, *::after, *::before {
   color: white;
+  font-family: SpaceMono ,monospace;
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: flex;
+  flex-flow: row nowrap;
+}
+.title{
+  color: var(--blackText);
+  font-size: 48px;
+  width: 64px;
+  font-weight: bolder;
+  align-content: center;
+}
+@keyframes slide-in{
+  0% {
+    transform: translatey(-100%);
+  }
+  100% {
+    transform: translatey(0)
+  }
+}
+@keyframes slide-in-inverse{
+  0% {
+    transform: translatey(100%);
+  }
+  100% {
+    transform: translatey(0)
+  }
+}
+.title.w1 {
+  animation: slide-in 1.5s ease-out;
+}
+.title.w2 {
+  animation: slide-in-inverse 1.4s ease-out;
+}
+
+/*tarjeta*/
+
+@keyframes scale{
+  0% {
+    transform: scale(100%);
+  }
+  100% {
+    transform: scale(0)
+  }
+}
+
+.card:hover {
+  animation: scale-in 1s ease-in-out; /*no se hacer animaciones*/
+  transform: scale(105%);
+  text-shadow: 3px black;/*queria hacer una sombra*/
 }
 
 .card {
   padding: 2rem;
-  background-color: blue;
+  background-color: var(--cardBG);
   margin: 3rem auto;
   width: 600px;
   height: 400px;
   border-radius: 2% / 5% ;
-  border: solid #070274 6px;
+  border: solid var(--bordercard) 6px;
   overflow: hidden;
 }
 .card__img {
   height: 100px;
   width: 100px;
   margin: auto;
-  border: solid white 3px;
+  border: solid var(--cardText) 3px;
   border-radius: 50%
 
 }
@@ -30,7 +87,7 @@
   }
   a {
     text-decoration: none;
-    color: white;
+    color: var(--cardText);
     font-weight:bolder;
   }
   li {
@@ -42,9 +99,6 @@
   text-align: center;
   font-weight: bolder;
 }
-header, footer  {
-  color: black;
-}
 
 .social-m__list {
   display: flex;
@@ -53,7 +107,7 @@ header, footer  {
   padding-inline-start: 0;
 }
 a:hover {
-  color: gold;
+  color: var(--golden);
   transform: scale(110%);
 }
 
@@ -76,6 +130,7 @@ a:hover {
     margin-block-end: 0;
     margin-block-start: 0;
   }
+  
 
 #nabla-Username {
   font-size: 4rem;
